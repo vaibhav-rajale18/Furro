@@ -269,7 +269,7 @@ export default function Schedule({ pet }) {
         </div>
         <Alarms />
       </div>
-      <p className="mt-2">Keep PlawPlus open for browser alarms.</p>
+      <p className="mt-2">Keep Furro open for browser alarms.</p>
       {!pets.length ? (
         <div className="panel mt-6 p-8 space-y-4">
           <CalendarDays />

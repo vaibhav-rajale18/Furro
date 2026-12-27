@@ -40,7 +40,7 @@ export default function Auth({ register }) {
           <p>
             {register
               ? "Start your pet’s care journal."
-              : "Log in to your PlawPlus account."}
+              : "Log in to your Furro account."}
           </p>
           {register && (
             <label>
@@ -66,7 +66,7 @@ export default function Auth({ register }) {
             {saving ? "Please wait…" : register ? "Sign up" : "Log in"}
           </button>
           <p>
-            {register ? "Already a member? " : "New to PlawPlus? "}
+            {register ? "Already a member? " : "New to Furro? "}
             <Link
               state={location.state}
               className="accent"

@@ -158,7 +158,7 @@ export default function Chat({ pet, messages, pending, send, initial }) {
           </button>
         </div>
         <small className="text-center mt-2">
-          PlawPlus AI provides general pet care guidance and is not a substitute
+          Furro AI provides general pet care guidance and is not a substitute
           for veterinary advice.
         </small>
       </form>

@@ -18,7 +18,7 @@ export default class ErrorBoundary extends Component {
             <PawPrint />
           </span>
           <h2>We couldn’t display this page</h2>
-          <p>Reload to try again, or return to the PlawPlus home page.</p>
+          <p>Reload to try again, or return to the Furro home page.</p>
           <div className="flex gap-5 flex-wrap items-center justify-center">
             <button className="btn" onClick={() => window.location.reload()}>
               Reload page

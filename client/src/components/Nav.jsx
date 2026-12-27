@@ -29,7 +29,7 @@ export default function Nav() {
           <span className="logo">
             <PawPrint size={25} fill="currentColor" />
           </span>
-          PlawPlus
+          Furro
         </Link>
         <nav className={open ? "expanded" : ""}>
           {links.map(([title, path]) => (

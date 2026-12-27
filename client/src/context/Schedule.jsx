@@ -25,7 +25,7 @@ export function ScheduleProvider({ children }) {
         if (seq.current === ticket) checkAlarms(user._id, data, toast);
       };
       if (navigator.locks)
-        await navigator.locks.request("plawplus-alarms", check);
+        await navigator.locks.request("furro-alarms", check);
       else check();
     } catch {
       if (ticket === seq.current) setError(true);

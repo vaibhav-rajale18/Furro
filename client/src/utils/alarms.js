@@ -6,7 +6,7 @@ export const localDate = (now = new Date()) =>
     String(now.getMonth() + 1).padStart(2, "0"),
     String(now.getDate()).padStart(2, "0"),
   ].join("-");
-export const alarmKey = (user) => "plawplus:alarms:" + user;
+export const alarmKey = (user) => "furro:alarms:" + user;
 export function checkAlarms(user, timeline, toast) {
   const now = new Date();
   const key = alarmKey(user);
@@ -24,7 +24,7 @@ export function checkAlarms(user, timeline, toast) {
     due.push(message);
     if (window.Notification?.permission === "granted") {
       try {
-        new Notification("PlawPlus · " + item.timeOfDay, {
+        new Notification("Furro · " + item.timeOfDay, {
           tag,
           body: message,
           icon: photoUrl(item.petId.photo),
