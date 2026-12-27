@@ -1,0 +1,38 @@
+# Private configuration
+.env
+.env.*
+!.env.example
+!server/.env.example
+!client/.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+.npmrc
+
+# Dependencies, builds and tests
+node_modules/
+dist/
+build/
+.vite/
+coverage/
+.nyc_output/
+*.local
+
+# Uploaded media and local data
+server/uploads/*
+!server/uploads/.gitkeep
+dump/
+*.bson
+
+# Logs, system files and editor settings
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
