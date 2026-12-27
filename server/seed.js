@@ -8,7 +8,7 @@ import bcrypt from "bcryptjs";
 import mongoose from "mongoose";
 await connect();
 try {
-  const email = "demo@plawplus.test";
+  const email = "demo@furro.test";
   let user = await User.findOne({ email });
   if (!user)
     user = await User.create({

@@ -7,7 +7,7 @@ import app from "./app.js";
 import User from "./models/User.js";
 
 test("security headers, sessions, pet isolation, uploads and request limits", async (t) => {
-  const dbName = "plawplus_test_" + randomUUID().replaceAll("-", "");
+  const dbName = "furro_test_" + randomUUID().replaceAll("-", "");
   await mongoose.connect(process.env.MONGO_URI, { dbName });
   const server = app.listen(0, "127.0.0.1");
   await new Promise((resolve) => server.once("listening", resolve));

@@ -7,7 +7,7 @@ import mongoose from "mongoose";
 import { randomUUID } from "node:crypto";
 import app from "./app.js";
 test("assistant context, history, isolation and provider modes", async (t) => {
-  const dbName = "plawplus_test_" + randomUUID().replaceAll("-", "");
+  const dbName = "furro_test_" + randomUUID().replaceAll("-", "");
   await mongoose.connect(process.env.MONGO_URI, { dbName });
   const server = app.listen(0, "127.0.0.1");
   await new Promise((resolve) => server.once("listening", resolve));

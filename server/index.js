@@ -17,7 +17,7 @@ try {
 }
 app.listen(process.env.PORT || 4000, () =>
   console.info(
-    "MongoDB connected. PlawPlus listening on",
+    "MongoDB connected. Furro listening on",
     process.env.PORT || 4000,
   ),
 );

@@ -1,6 +1,6 @@
-# PlawPlus
+# Furro
 
-PlawPlus gives multi-pet households a daily checklist, a health record for each pet, and a care assistant that uses those records. Owners can check off breakfast, see which vaccine is due, and ask about a pet’s routine without retyping its diet, allergies or medications.
+Furro gives multi-pet households a daily checklist, a health record for each pet, and a care assistant that uses those records. Owners can check off breakfast, see which vaccine is due, and ask about a pet’s routine without retyping its diet, allergies or medications.
 
 **Try it locally** · [Setup](#local-setup) · [Architecture](#architecture) · [Tests](#tests) · [Deployment](#deployment)
 
@@ -26,8 +26,8 @@ PlawPlus gives multi-pet households a daily checklist, a health record for each 
 Use Node.js 24, npm and a running MongoDB instance. Replace `<repository-url>` with the URL of your clone source. If you already have the project, start in its root directory.
 
 ```sh
-git clone <repository-url> PlawPlus
-cd PlawPlus
+git clone <repository-url> Furro
+cd Furro
 cd server
 npm ci
 cp .env.example .env
@@ -52,7 +52,7 @@ cp .env.example .env
 npm run dev
 ```
 
-Open [PlawPlus](http://localhost:5173) and sign in with **demo@plawplus.test** and **MapleMilo42!**. The [health endpoint](http://localhost:4000/api/health) should return `{"status":"ok","db":"connected"}`.
+Open [Furro](http://localhost:5173) and sign in with **demo@furro.test** and **MapleMilo42!**. The [health endpoint](http://localhost:4000/api/health) should return `{"status":"ok","db":"connected"}`.
 
 **Two-minute walkthrough** — Check off Maple’s breakfast, switch to Milo in Health Vault, then open Weight Tracker. Ask the assistant which vaccinations need attention. Switch pets to see how the context and conversation change. The demo includes four meals, two reminders, four vaccinations, two active medications and ten weigh-ins across both pets.
 
@@ -91,7 +91,7 @@ Only the API address belongs in the client build. Keep server secrets out of all
 | --- | --- | --- | --- |
 | server/.env | `PORT` | `4000` | Express listening port |
 | server/.env | `CLIENT_ORIGIN` | `http://localhost:5173` | Required exact browser origin, without a trailing slash |
-| server/.env | `MONGO_URI` | `mongodb://127.0.0.1:27017/plawplus` | Required MongoDB connection |
+| server/.env | `MONGO_URI` | `mongodb://127.0.0.1:27017/furro` | Required MongoDB connection |
 | server/.env | `JWT_SECRET` | `replace-with-a-strong-random-secret` | Replace before startup with a random secret of at least 32 characters |
 | server/.env | `NODE_ENV` | `development` | Set to `production` for secure cookies over HTTPS |
 | server/.env | `TRUST_PROXY_HOPS` | `0` | Set only for a known, fixed number of trusted proxy hops |
